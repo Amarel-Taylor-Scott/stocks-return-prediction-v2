@@ -1,0 +1,7 @@
+# stocks-return-prediction-v2
+
+> Leakage-safe expanding-window Rank IC cross-sectional equity return pipeline, causal distillation, and aligned blend court (MIT).
+
+- Companion Physical-AI Supply-Chain & Materials Kit: https://github.com/Amarel-Taylor-Scott/equity-research-signal-kit
+- Interactive Physical-AI Supply-Chain & SiC/AlSiC Lab: https://amarel-taylor-scott.github.io/playgrounds/physical-ai-supply-chain-and-materials-lab/
+- Multi-Silo Analog 0-100 Org Brain: https://teleionlabs.com/examples/github-org-brain

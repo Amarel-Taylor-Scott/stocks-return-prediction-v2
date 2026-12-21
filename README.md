@@ -39,9 +39,9 @@ The run writes an exact JSON receipt, an audited model submission ZIP, and a
 small submission-command handoff. The training script itself never submits to
 Kaggle; platform submissions are separate, explicit transactions.
 
-## Verified run — 2026-07-12
+## Verified run  -  2026-07-12
 
-| Member | Dates 1201–1450 | Dates 1451–1701 |
+| Member | Dates 1201-1450 | Dates 1451-1701 |
 |---|---:|---:|
 | Past-only code prior | 0.00110 | 0.01913 |
 | Ridge | 0.07349 | 0.07932 |
@@ -70,7 +70,7 @@ The selected 80% LightGBM / 20% Ridge blend reached **0.089416 mean daily Rank I
 
 Official URL: <https://www.kaggle.com/competitions/stocks-return-prediction-v-2>
 
-## Second generation — causal target distillation
+## Second generation  -  causal target distillation
 
 Train-only forensics identified the exact rank target construction as the `f_2`
 product at dates `t+2...t+5`. A static future-row version scores almost `1.0`,
@@ -90,3 +90,10 @@ The causal distilled submission later scored `0.08961` public versus v1
 a real but tiny `+0.00007` over v1. Four of five daily slots were used; the last
 slot was deliberately preserved. See the audit and submission transaction for
 the transfer diagnosis and stop rule.
+
+
+## Related Quantitative & Physical-AI Supply-Chain Research
+
+- [equity-research-signal-kit (v0.3.0)](https://github.com/Amarel-Taylor-Scott/equity-research-signal-kit): 10-tier Physical-AI manufacturing supply-chain rebound engine, `4H-SiC`/`AlSiC` thermal substrate figure-of-merit scorer, and walk-forward factor evaluator.
+- [Interactive Physical-AI Supply-Chain & Materials Science Lab](https://amarel-taylor-scott.github.io/playgrounds/physical-ai-supply-chain-and-materials-lab/)
+- [Teleion Multi-Silo Analog 0-100 Org Brain (70% Default Usable Confidence)](https://teleionlabs.com/examples/github-org-brain)
